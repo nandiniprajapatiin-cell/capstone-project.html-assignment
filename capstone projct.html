@@ -1,0 +1,323 @@
+ <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Foodie — Food Delivery</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Accessibility: skip link -->
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="https://share.google/images/fLMnxV6csflGnv0zR" alt="Foodie logo placeholder" class="logo-img">
+        <span class="brand-name">Foodie</span>
+      </div>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a class="btn btn-outline" href="#login">Login</a>
+        <a class="btn btn-primary" href="#signup">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero / Banner -->
+    <section class="hero" aria-label="Hero banner">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Delicious food, delivered to you</h1>
+          <p>Order from your favorite restaurants and get your meals fast, fresh and hot. Discover the best food in your city with Foodie.</p>
+          <form class="search-bar" role="search" aria-label="Search restaurants">
+            <label for="location" class="visually-hidden">Enter your location</label>
+            <input id="location" name="location" type="text" placeholder="Enter your location" required>
+
+            <label for="category" class="visually-hidden">Select category</label>
+            <select id="category" name="category">
+              <option>All Categories</option>
+              <option>Pizza</option>
+              <option>Burgers</option>
+              <option>Sushi</option>
+              <option>Indian</option>
+            </select>
+
+            <button class="btn btn-search" type="submit">Search</button>
+          </form>
+        </div>
+
+        <div class="hero-image">
+          <!-- using provided image path as hero image -->
+          <img src="https://share.google/yriIGMq80NSLz7WcN" alt="Assortment of delicious meals" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories container" aria-label="Browse by category">
+      <h2 class="section-title">Browse by Category</h2>
+      <ul class="category-list">
+        <li><button class="category-btn">🍕 Pizza</button></li>
+        <li><button class="category-btn">🍔 Burgers</button></li>
+        <li><button class="category-btn">🍣 Sushi</button></li>
+        <li><button class="category-btn">🍛 Indian</button></li>
+        <li><button class="category-btn">🥡 Chinese</button></li>
+        <li><button class="category-btn">🍰 Desserts</button></li>
+      </ul>
+    </section>
+
+    <!-- Featured Restaurants -->
+    <section id="restaurants" class="featured container" aria-label="Featured restaurants">
+      <h2 class="section-title">Featured Restaurants</h2>
+
+      <div class="grid restaurants-grid">
+        <article class="card">
+          <img src="https://share.google/Q3UTGKY5m7OCP7F5w" alt="Pizza Palace interior" class="card-img">
+          <div class="card-body">
+            <h3 class="card-title">Pizza Palace</h3>
+            <p class="muted">Pizza • Italian</p>
+            <div class="card-meta">⭐ 4.8 • 500+ orders</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://share.google/Tx4FWoGpW0tFLGvf1" alt="Burger Hub" class="card-img">
+          <div class="card-body">
+            <h3 class="card-title">Burger Hub</h3>
+            <p class="muted">Burgers • Fast Food</p>
+            <div class="card-meta">⭐ 4.6 • 1k+ orders</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://share.google/2gsIaDycY160xCY5l" alt="Sushi World" class="card-img">
+          <div class="card-body">
+            <h3 class="card-title">Sushi World</h3>
+            <p class="muted">Sushi • Japanese</p>
+            <div class="card-meta">⭐ 4.7 • 800+ orders</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://share.google/WFy407kSCDtIpTPvh" alt="Spice Route dishes" class="card-img">
+          <div class="card-body">
+            <h3 class="card-title">Spice Route</h3>
+            <p class="muted">Indian • Curry</p>
+            <div class="card-meta">⭐ 4.5 • 300+ orders</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Menu Grid -->
+    <section id="menu" class="menu container" aria-label="Menu items">
+      <h2 class="section-title">Popular Menu Items</h2>
+
+      <!-- filters sidebar (visual only) -->
+      <aside class="filters" aria-label="Menu filters">
+        <form class="filters-form" aria-label="Filters form">
+          <fieldset>
+            <legend>Filter (visual only)</legend>
+            <label><input type="checkbox" name="veg"> Veg</label>
+            <label><input type="checkbox" name="spicy"> Spicy</label>
+            <label><input type="checkbox" name="popular" checked> Popular</label>
+          </fieldset>
+
+          <label for="price-range">Max price</label>
+          <input id="price-range" type="range" min="100" max="1000" value="500">
+        </form>
+      </aside>
+
+      <div class="menu-grid">
+        <!-- each menu item as article -->
+        <article class="menu-card">
+          <img src="https://share.google/oFqRhzmjb3nb3i6e7" alt="Margherita pizza" class="menu-img">
+          <div class="menu-body">
+            <h3>Margherita Pizza</h3>
+            <p class="muted">Tomato, basil, mozzarella</p>
+            <div class="menu-actions">
+              <span class="price">₹299</span>
+              <button class="btn btn-sm">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="https://share.google/MpgrCxwCTYyqvdgVT" alt="Classic Burger" class="menu-img">
+          <div class="menu-body">
+            <h3>Classic Burger</h3>
+            <p class="muted">Beef patty, cheese, lettuce</p>
+            <div class="menu-actions">
+              <span class="price">₹199</span>
+              <button class="btn btn-sm">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="https://share.google/hponssSOccwsLA8Q8" alt="Sushi platter" class="menu-img">
+          <div class="menu-body">
+            <h3>Sushi Platter</h3>
+            <p class="muted">Assorted nigiri & rolls</p>
+            <div class="menu-actions">
+              <span class="price">₹699</span>
+              <button class="btn btn-sm">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="https://share.google/97SBXmksq0Lwoniex" alt="Butter chicken" class="menu-img">
+          <div class="menu-body">
+            <h3>Butter Chicken</h3>
+            <p class="muted">Creamy tomato curry</p>
+            <div class="menu-actions">
+              <span class="price">₹349</span>
+              <button class="btn btn-sm">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="https://share.google/kheEgbK4MewUMi92w" alt="Chocolate cake" class="menu-img">
+          <div class="menu-body">
+            <h3>Chocolate Cake</h3>
+            <p class="muted">Dark chocolate layers</p>
+            <div class="menu-actions">
+              <span class="price">₹149</span>
+              <button class="btn btn-sm">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="https://share.google/5tiAgqpKcc6NqsqYP" alt="Veg noodles" class="menu-img">
+          <div class="menu-body">
+            <h3>Veg Noodles</h3>
+            <p class="muted">Stir-fried veggies & noodles</p>
+            <div class="menu-actions">
+              <span class="price">₹179</span>
+              <button class="btn btn-sm">Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Promo / Offers -->
+    <section id="offers" class="offers container" aria-label="Promo offers">
+      <h2 class="section-title">Promo Offers</h2>
+      <ul class="offers-list">
+        <li>🎉 Get 30% OFF on your first order</li>
+        <li>🚚 Free delivery on orders above ₹500</li>
+        <li>🍔 Buy 1 Get 1 Free on Burgers every Friday</li>
+      </ul>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials container" aria-label="Customer testimonials">
+      <h2 class="section-title">What Our Customers Say</h2>
+      <div class="grid testimonial-grid">
+        <article class="testimonial">
+          <p class="quote">"Foodie makes ordering food so easy and quick! Delivery is always on time."</p>
+          <p class="author">— Sarah M.</p>
+        </article>
+
+        <article class="testimonial">
+          <p class="quote">"Great selection of restaurants and amazing offers. Highly recommend!"</p>
+          <p class="author">— James L.</p>
+        </article>
+
+        <article class="testimonial">
+          <p class="quote">"The app is super user-friendly and customer support is fantastic."</p>
+          <p class="author">— Priya S.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact / Signup Form -->
+    <section id="contact" class="contact container" aria-label="Contact or sign up">
+      <h2 class="section-title">Contact / Sign up</h2>
+
+      <form class="contact-form" action="#" method="post" novalidate>
+        <div class="form-grid">
+          <label for="name">Full name <span aria-hidden="true">*</span>
+            <input id="name" name="name" type="text" placeholder="Your name" required>
+          </label>
+
+          <label for="email">Email <span aria-hidden="true">*</span>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          </label>
+
+          <label for="phone">Phone
+            <input id="phone" name="phone" type="tel" placeholder="98765 43210">
+          </label>
+
+          <label for="message">Message
+            <textarea id="message" name="message" rows="4" placeholder="How can we help?"></textarea>
+          </label>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Submit</button>
+          <button type="reset" class="btn btn-outline">Reset</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="https://share.google/6BWAMB3I5faBRhImG" alt="Foodie small logo" class="logo-small">
+        <p>Foodie — Fast. Fresh. Tasty.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-contact">
+        <p>Contact: <a href="mailto:help@foodie.example">help@foodie.example</a></p>
+        <div class="socials" aria-hidden="false">
+          <!-- simple svg icons -->
+          <a aria-label="Facebook" href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2.1V12h2.1V9.8c0-2.1 1.2-3.3 3-3.3.9 0 1.8.1 1.8.1v2h-1c-1 0-1.3.6-1.3 1.2V12h2.3l-.4 2.9h-1.9v7A10 10 0 0 0 22 12z" fill="currentColor"/></svg></a>
+          <a aria-label="Twitter" href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 5.9c-.6.3-1.2.5-1.9.6.7-.4 1.2-1 1.5-1.8-.7.4-1.5.7-2.3.8A3.8 3.8 0 0 0 12.6 9c0 .3 0 .5.1.8-3.2-.2-6-1.7-7.9-4.1-.3.6-.5 1.2-.5 2 0 1.3.7 2.5 1.7 3.2-.6 0-1.1-.2-1.6-.4v.1c0 2 1.4 3.6 3.3 4-.3.1-.7.1-1 .1-.2 0-.5 0-.7-.1.5 1.6 2 2.8 3.8 2.8A7.6 7.6 0 0 1 3 19.2c-.3 0-.6 0-.9-.1A10.8 10.8 0 0 0 8 21c7.5 0 11.6-6.4 11.6-11.9v-.5c.8-.6 1.6-1.3 2.2-2.1-.7.4-1.5.7-2.4.8z" fill="currentColor"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <div class="container">
+        <small>© <span id="year"></span> Foodie. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // small enhancement: update year (no build tools)
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
